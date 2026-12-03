@@ -1,3 +1,4 @@
+// Experiment with auto, static, register and extern variables.
 #include <stdio.h>
  int globalCount = 100; 
  void show(void)
