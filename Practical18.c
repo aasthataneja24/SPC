@@ -1,4 +1,5 @@
- #include <stdio.h>
+// Write a program to display prime numbers between intervals using a function.
+#include <stdio.h>
   int isPrime(int n)
  {
      int i;
