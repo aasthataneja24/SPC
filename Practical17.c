@@ -1,4 +1,5 @@
- #include <stdio.h>
+// Write programs for (a) printing first 10 Fibonacci numbers, (b) sum of even numbers till N, and (c) use break, continue and goto in a loop.
+#include <stdio.h>
   int main( )
  {
      int i, n, sum = 0;
