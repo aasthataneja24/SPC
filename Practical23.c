@@ -1,4 +1,5 @@
- #include <stdio.h>
+// Create a program to multiply two matrices using multidimensional arrays.
+#include <stdio.h>
   int main( )
  {
      int a[10][10], b[10][10], c[10][10];
