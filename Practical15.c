@@ -1,3 +1,4 @@
+// Write programs to print the two star patterns.
 #include <stdio.h>
  int main( )
 {
