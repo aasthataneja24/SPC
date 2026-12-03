@@ -1,4 +1,5 @@
- #include <stdio.h>
+// Use switch-case to (i) check whether an input alphabet is a vowel or consonant and (ii) check whether a number is positive, negative or zero.
+#include <stdio.h>
   int main( )
  {
      char ch;
