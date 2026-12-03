@@ -1,4 +1,5 @@
- #include <stdio.h>
+//Implement a C program to store information of five employees using an array of structures and an array within a structure.
+#include <stdio.h>
   struct Employee {
      int id;
      char name[30];
