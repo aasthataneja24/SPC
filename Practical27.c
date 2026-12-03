@@ -1,4 +1,5 @@
- #include <stdio.h>
+ // Create a program to add two complex numbers using structures in C.
+#include <stdio.h>
   struct Complex {
      float real;
      float imag;
