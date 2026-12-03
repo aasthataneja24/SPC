@@ -1,4 +1,5 @@
- #include <stdio.h>
+// Store marks of students in an array, calculate total, average, highest and lowest marks. Also implement a 2D array for matrix addition.
+#include <stdio.h>
   int main( )
  {
      int marks[5], i, total = 0, high, low;
