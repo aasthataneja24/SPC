@@ -1,3 +1,4 @@
+// Write a menu-driven program to demonstrate string functions strlen, strcat, strcpy, strcmp and strrev.
 #include <stdio.h>
 #include <string.h>
  void reverseString(char s[])
