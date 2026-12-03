@@ -1,4 +1,4 @@
-Write a program to print the multiplication pattern from 1 to 6.
+// Write a program to print the multiplication pattern from 1 to 6.
 #include <stdio.h>
   int main( )
  {
