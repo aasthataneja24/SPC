@@ -1,4 +1,5 @@
- #include <stdio.h>
+// Given an array of integers, find all duplicate elements.
+#include <stdio.h>
   int main( )
  {
      int a[100], n, i, j, found;
