@@ -1,0 +1,27 @@
+// Reverse an Array In Place
+#include <stdio.h>
+
+int main()
+{
+    int n, a[100], i, temp;
+    scanf("%d", &n);
+    for(i = 0; i < n; i++)
+    {
+        scanf("%d", &a[i]);
+    }
+    int start = 0;
+    int end = n - 1;
+    while(start < end)
+    {
+        temp = a[start];
+        a[start] = a[end];
+        a[end] = temp;
+        start++;
+        end--;
+    }
+    for(i = 0; i < n; i++)
+    {
+        printf("%d ", a[i]);
+    }
+    return 0;
+}
